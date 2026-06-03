@@ -43,6 +43,13 @@ class AboutPage extends StatelessWidget {
           SizedBox(height: 20),
         ],
       ),
+
+      floatingActionButton: FloatingActionButton(
+        onPressed: () {
+          Navigator.pushNamed(context, '/home');
+        },
+        child: Icon(Icons.home),
+      ),
     );
   }
 }

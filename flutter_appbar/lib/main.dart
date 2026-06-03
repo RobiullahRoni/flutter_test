@@ -181,6 +181,12 @@ class HomePage1 extends StatelessWidget {
           ],
         ),
       ),
+      floatingActionButton: FloatingActionButton(
+        onPressed: () {
+          Navigator.pushNamed(context, '/home');
+        },
+        child: Icon(Icons.home),
+      ),
     );
   }
 }
